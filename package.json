@@ -1,0 +1,51 @@
+{
+  "name": "omnibus-price",
+  "version": "0.1.0",
+  "description": "EU Omnibus prior price: the lowest price in the 30 days before a price reduction, with national rules for all 27 Member States.",
+  "license": "MIT",
+  "author": {
+    "name": "Vijay Misal",
+    "email": "misalvijay153@gmail.com",
+    "url": "https://github.com/vjymisal0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dev-tools-In/omnibus-price.git"
+  },
+  "homepage": "https://github.com/dev-tools-In/omnibus-price#readme",
+  "bugs": {
+    "url": "https://github.com/dev-tools-In/omnibus-price/issues"
+  },
+  "keywords": [
+    "omnibus",
+    "omnibus-directive",
+    "eu",
+    "ecommerce",
+    "price-history",
+    "lowest-price",
+    "prior-price",
+    "discount",
+    "pricing",
+    "compliance"
+  ],
+  "type": "commonjs",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "files": [
+    "lib/",
+    "index.js",
+    "index.d.ts",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test"
+  },
+  "funding": [
+    "https://github.com/sponsors/vjymisal0",
+    "https://buymeacoffee.com/vjymisal0"
+  ]
+}
