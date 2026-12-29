@@ -1,6 +1,6 @@
 {
   "name": "omnibus-price",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "EU Omnibus prior price: the lowest price in the 30 days before a price reduction, with national rules for all 27 Member States.",
   "license": "MIT",
   "author": {
@@ -12,7 +12,7 @@
     "type": "git",
     "url": "git+https://github.com/dev-tools-In/omnibus-price.git"
   },
-  "homepage": "https://github.com/dev-tools-In/omnibus-price#readme",
+  "homepage": "https://omnibus-price.vijaymisal.tech",
   "bugs": {
     "url": "https://github.com/dev-tools-In/omnibus-price/issues"
   },
